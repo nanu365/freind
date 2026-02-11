@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secret Website – Chimde, Tulga, Angaraga</title>
+    
+    <!-- Google Search Console Verification -->
+    <meta name="google-site-verification" content="YOUR_CODE_HERE" />
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Interactive secret website about Chimde, Tulga, and Angaraga. Click names to see info, age, and hobby.">
+    <meta name="keywords" content="Chimde, Tulga, Angaraga, MLBB, secret website">
+    <meta name="robots" content="index, follow">
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f0f0f0;
+            text-align: center;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            margin: 10px 0;
+        }
+
+        li button {
+            font-size: 20px;
+            padding: 10px 20px;
+            cursor: pointer;
+            background-color: #0077cc;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        li button:hover {
+            background-color: #ff6600;
+        }
+
+        .person-info {
+            display: none;
+            margin-top: 30px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+            margin-left: auto;
+            margin-right: auto;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        .person-info img {
+            width: 200px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Secret Website</h1>
+<h2>Click a name to see info</h2>
+
+<ul>
+    <li><button onclick="showPerson('chimde')">Chimde</button></li>
+    <li><button onclick="showPerson('tulga')">Tulga</button></li>
+    <li><button onclick="showPerson('angaraga')">Angaraga</button></li>
+</ul>
+
+<div id="chimde" class="person-info">
+    <h3>Chimde</h3>
+    <img src="chimde.jpeg" alt="Chimde">
+    <p>Name: Chimde</p>
+    <p>Age: 14</p>
+    <p>Favorite hobby: MLBB</p>
+</div>
+
+<div id="tulga" class="person-info">
+    <h3>Tulga</h3>
+    <img src="tulga.jpeg" alt="Tulga">
+    <p>Name: Tulga</p>
+    <p>Age: 14</p>
+    <p>Favorite hobby: MLBB</p>
+</div>
+
+<div id="angaraga" class="person-info">
+    <h3>Angaraga</h3>
+    <img src="mars.jpeg" alt="Angaraga">
+    <p>Name: Angaraga</p>
+    <p>Age: 14</p>
+    <p>Favorite hobby: MLBB</p>
+</div>
+
+<script>
+    function showPerson(personId) {
+        // Hide all person info first
+        let persons = document.querySelectorAll('.person-info');
+        persons.forEach(p => p.style.display = 'none');
+
+        // Show selected person
+        let selected = document.getElementById(personId);
+        selected.style.display = 'block';
+    }
+</script>
+
+</body>
+</html>
